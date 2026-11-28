@@ -4,7 +4,7 @@ A collection of Java coursework and programming exercises from my ongoing studie
 
 ## About Me
 
-I am a Computer Engineering student at Embry-Riddle Aeronautical University, expected to graduate in May 2029. This portfolio is a snapshot of my learning; the work includes a mix of my implementations, assignment scaffolding, and iterative coursework.
+I am a Computer Engineering student at Embry-Riddle Aeronautical University, expected to graduate in May 2029. This portfolio is a snapshot of my learning; the work includes a mix of my implementations, assignment scaffolding, and interative coursework.
 
 ## Learning Objectives
 
